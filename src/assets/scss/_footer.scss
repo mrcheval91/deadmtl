@@ -1,0 +1,11 @@
+@use 'variables' as *;
+
+.site-footer {
+  background: $surface;
+  border-top: 1px solid $border;
+  padding: 1rem $gap;
+  text-align: center;
+  font-size: 0.8rem;
+  color: $text-muted;
+  font-family: $font-mono;
+}

@@ -1,0 +1,17 @@
+{
+  "name": "deadmtl",
+  "version": "0.1.0",
+  "description": "DeadMTL - Montreal Project Zomboid survival server site",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "clean": "node scripts/clean.mjs",
+    "check": "npm run build && node scripts/check-dist.mjs"
+  },
+  "devDependencies": {
+    "sass": "^1.87.0"
+  }
+}

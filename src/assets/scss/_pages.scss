@@ -1,0 +1,59 @@
+@use 'variables' as *;
+
+// Home page
+.hero {
+  margin-bottom: 2rem;
+
+  .hero-tag {
+    font-family: $font-mono;
+    font-size: 0.8rem;
+    color: $accent;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+  }
+
+  h1 { margin-bottom: 0.6rem; }
+
+  .hero-line {
+    font-size: 0.95rem;
+    color: $text-dim;
+    max-width: 58ch;
+    margin-top: 0.5rem;
+  }
+}
+
+// 404
+.page-404 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 4rem 0;
+
+  .err-code {
+    font-family: $font-mono;
+    font-size: 4rem;
+    color: $border;
+    line-height: 1;
+    margin-bottom: 1rem;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+    margin-bottom: 0.75rem;
+  }
+}
+
+// Status indicators rendered by JS
+[data-status]::after {
+  display: inline-block;
+  font-family: $font-mono;
+  font-size: 0.75rem;
+  padding: 0.15em 0.55em;
+  border-radius: $radius;
+  border: 1px solid;
+  vertical-align: middle;
+  white-space: nowrap;
+  margin-left: 0.5rem;
+}

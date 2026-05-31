@@ -1,0 +1,108 @@
+@use 'variables' as *;
+
+// Panel / card
+.panel {
+  background: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $gap;
+
+  h3 { margin-top: 0; }
+  p  { font-size: 0.9rem; color: $text-dim; margin-top: 0.4rem; margin-bottom: 0.75rem; }
+}
+
+.panel--accent { border-left: 3px solid $accent; }
+.panel--warn   { border-left: 3px solid $danger; }
+
+// Notice box
+.notice {
+  background: $surface;
+  border-left: 3px solid $accent;
+  padding: $gap-sm $gap;
+  margin: $gap 0;
+  font-size: 0.95rem;
+
+  &--warn { border-color: $danger; }
+}
+
+// Status badge
+.badge {
+  display: inline-block;
+  font-family: $font-mono;
+  font-size: 0.75rem;
+  padding: 0.15em 0.55em;
+  border-radius: $radius;
+  border: 1px solid;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.badge--setup   { color: $accent-light; border-color: $accent; background: rgba($accent, 0.08); }
+.badge--offline { color: $danger;       border-color: $danger; background: rgba($danger, 0.08); }
+.badge--pending { color: $text-dim;     border-color: $border; background: $surface; }
+.badge--online  { color: $accent-light; border-color: $accent; background: rgba($accent, 0.12); }
+.badge--none    { color: $text-dim;     border-color: $border; background: $surface; }
+
+// Status table
+.status-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+
+  th, td {
+    padding: 0.55rem 0.9rem;
+    text-align: left;
+    border: 1px solid $border;
+  }
+
+  th {
+    background: $surface;
+    color: $text-dim;
+    font-family: $font-mono;
+    font-weight: normal;
+  }
+}
+
+// Rule list
+.rule-list {
+  list-style: none;
+  padding: 0;
+  counter-reset: rule;
+
+  li {
+    counter-increment: rule;
+    padding: 0.55rem 0 0.55rem 2.5rem;
+    position: relative;
+    border-bottom: 1px solid $border-subtle;
+
+    &::before {
+      content: counter(rule, decimal-leading-zero);
+      position: absolute;
+      left: 0;
+      color: $accent;
+      font-family: $font-mono;
+      font-size: 0.82rem;
+      top: 0.58rem;
+    }
+
+    &:last-child { border-bottom: none; }
+  }
+}
+
+// Btn link
+.btn {
+  display: inline-block;
+  font-family: $font-mono;
+  font-size: 0.85rem;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid $accent;
+  color: $accent-light;
+  border-radius: $radius;
+
+  &:hover {
+    background: $accent;
+    color: $bg;
+    text-decoration: none;
+  }
+}

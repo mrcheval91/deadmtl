@@ -1,0 +1,35 @@
+@use 'variables' as *;
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: $bg;
+  color: $text;
+  font-family: $font-body;
+  line-height: 1.7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img, svg { display: block; max-width: 100%; }
+
+a { color: $accent-light; text-decoration: none; }
+a:hover { color: $accent-light; text-decoration: underline; }
+
+ul, ol { padding-left: 1.4rem; }
+
+hr {
+  border: none;
+  border-top: 1px solid $border;
+  margin: $gap 0;
+}

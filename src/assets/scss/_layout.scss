@@ -1,0 +1,80 @@
+@use 'variables' as *;
+
+.page-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: $container;
+  margin: 0 auto;
+  padding: 0 $gap;
+}
+
+main {
+  flex: 1;
+  padding: 2.5rem 0;
+
+  .container > * + * { margin-top: 1.25rem; }
+}
+
+h1 {
+  font-family: $font-mono;
+  font-size: 2rem;
+  letter-spacing: 0.02em;
+  color: $accent-light;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-family: $font-mono;
+  font-size: 1.15rem;
+  color: $text;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid $border;
+}
+
+h3 {
+  font-family: $font-mono;
+  font-size: 0.95rem;
+  color: $accent-light;
+  margin-top: 1.25rem;
+  margin-bottom: 0.4rem;
+}
+
+p + p { margin-top: 0.9rem; }
+
+p, li { max-width: 68ch; }
+
+.lead {
+  font-size: 1.05rem;
+  color: $text-dim;
+  margin-bottom: 1.5rem;
+}
+
+.section-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: $gap-sm;
+  margin: $gap 0;
+}
+
+code, kbd {
+  font-family: $font-mono;
+  font-size: 0.88em;
+  background: $surface-raised;
+  border: 1px solid $border;
+  padding: 0.1em 0.4em;
+  border-radius: $radius;
+  color: $accent-light;
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 1.5rem; }
+  main { padding: 1.5rem 0; }
+  .container { padding: 0 1rem; }
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DeadMTL server status - Season 0 setup progress.">
+  <title>Status &mdash; DeadMTL</title>
+  <link rel="stylesheet" href="assets/main.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <a class="nav-brand" href="index.html">DEADMTL</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="rules.html">Rules</a></li>
+    <li><a href="join.html">Join</a></li>
+    <li><a href="status.html" class="active">Status</a></li>
+  </ul>
+</nav>
+
+<div class="page-wrap">
+<main>
+  <div class="container">
+
+    <h1>Status</h1>
+    <p class="lead">Season 0 &mdash; In Setup. The game server is not running.</p>
+
+    <div class="notice notice--warn">
+      This page is manually updated. It is not a live connection check.
+      Do not rely on it for real-time server state.
+    </div>
+
+    <h2>Service Status</h2>
+    <table class="status-table">
+      <tr><th>Service</th><th>Status</th></tr>
+      <tr>
+        <td>Website (deadmtl.com)</td>
+        <td><span data-status="setup"></span></td>
+      </tr>
+      <tr>
+        <td>Discord</td>
+        <td><span data-status="pending"></span></td>
+      </tr>
+      <tr>
+        <td>Game Server</td>
+        <td><span data-status="offline"></span></td>
+      </tr>
+      <tr>
+        <td>Whitelist Applications</td>
+        <td>Closed &mdash; not yet open</td>
+      </tr>
+      <tr>
+        <td>Season 0</td>
+        <td><span data-status="setup"></span></td>
+      </tr>
+    </table>
+
+    <h2>Monetization</h2>
+    <table class="status-table">
+      <tr><th>Item</th><th>Status</th></tr>
+      <tr><td>Paid perks, loot, XP, or advantages</td><td><span data-status="none"></span></td></tr>
+      <tr><td>Donor weapons or safehouses</td><td><span data-status="none"></span></td></tr>
+      <tr><td>Pay-to-win mechanics</td><td><span data-status="none"></span></td></tr>
+    </table>
+
+    <h2>Setup Progress</h2>
+    <table class="status-table">
+      <tr><th>Step</th><th>Status</th></tr>
+      <tr><td>Site built and deployed</td><td><span data-status="setup"></span></td></tr>
+      <tr><td>Ops repo initialized</td><td><span data-status="setup"></span></td></tr>
+      <tr><td>Custom map (pz-sud-ouest-montreal)</td><td>In progress</td></tr>
+      <tr><td>Server host provisioned</td><td><span data-status="pending"></span></td></tr>
+      <tr><td>Server software installed</td><td><span data-status="pending"></span></td></tr>
+      <tr><td>Mod list finalized</td><td><span data-status="pending"></span></td></tr>
+      <tr><td>Map tested on server</td><td><span data-status="pending"></span></td></tr>
+      <tr><td>Discord created</td><td><span data-status="pending"></span></td></tr>
+      <tr><td>Whitelist open</td><td><span data-status="pending"></span></td></tr>
+      <tr><td>Season 0 launch</td><td><span data-status="pending"></span></td></tr>
+    </table>
+
+    <h2>Notes</h2>
+    <p>
+      There is no estimated launch date. This page will be updated as setup progresses.
+      No uptime data, player counts, or connection info will be published until
+      the server is actually running.
+    </p>
+
+  </div>
+</main>
+</div>
+
+<footer class="site-footer">
+  DeadMTL is an independent community server project and is not affiliated with The Indie Stone.
+  &copy; <span class="js-year"></span>
+</footer>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>

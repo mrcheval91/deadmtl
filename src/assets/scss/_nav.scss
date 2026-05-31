@@ -1,0 +1,49 @@
+@use 'variables' as *;
+
+.site-nav {
+  background: $surface;
+  border-bottom: 1px solid $border;
+  display: flex;
+  align-items: center;
+  gap: $gap-sm;
+  padding: 0 $gap;
+  min-height: 3rem;
+  flex-wrap: wrap;
+}
+
+.nav-brand {
+  font-family: $font-mono;
+  font-size: 1rem;
+  font-weight: bold;
+  color: $accent-light;
+  letter-spacing: 0.06em;
+  margin-right: auto;
+  white-space: nowrap;
+  padding: 0.5rem 0;
+
+  &:hover { color: $accent-light; text-decoration: none; }
+}
+
+.nav-links {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: $gap-sm;
+  flex-wrap: wrap;
+
+  li a {
+    font-family: $font-mono;
+    font-size: 0.85rem;
+    color: $text-dim;
+    padding: 0.5rem 0;
+    display: block;
+
+    &:hover { color: $text; text-decoration: none; }
+    &.active { color: $accent-light; }
+  }
+}
+
+@media (max-width: 480px) {
+  .site-nav { padding: 0.5rem 1rem; gap: 0.5rem; }
+  .nav-links { gap: 0.4rem; }
+}
